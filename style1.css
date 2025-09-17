@@ -1,0 +1,85 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* smooth scrolling */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa; /* light background */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===========================
+   🔹 Custom Branding Colors
+   =========================== */
+:root {
+  --primary-color: #ff6600;   /* Orange for buttons/links */
+  --secondary-color: #333333; /* Dark for text/navbar */
+  --light-color: #ffffff;
+  --accent-color: #0099ff;    /* Blue accent */
+}
+
+/* Override Bootstrap primary */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: #e65c00 !important; /* darker orange */
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--secondary-color) !important;
+}
+
+.navbar-brand, .nav-link {
+  color: var(--light-color) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--primary-color) !important;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 60vh;       /* Adjust height */;
+  object-fit: cover;  /* Keep aspect ratio */
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Cards */
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Buttons full width on mobile */
+@media (max-width: 576px) {
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
